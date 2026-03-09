@@ -1,6 +1,6 @@
 from flask import Flask, request, jsonify
 import requests
-import psycopg2
+# import psycopg2
 import os
 from flask_cors import CORS
 
@@ -56,11 +56,11 @@ def add_customer():
 
 
 # PostgreSQL connection details (edit as needed)
-PG_HOST = os.environ.get('PG_HOST', 'localhost')
-PG_PORT = os.environ.get('PG_PORT', '5432')
-PG_USER = os.environ.get('PG_USER', 'postgres')
-PG_PASSWORD = os.environ.get('PG_PASSWORD', 'postgres')
-PG_DB = os.environ.get('PG_DB', 'myfirstproject')
+# PG_HOST = os.environ.get('PG_HOST', 'localhost')
+# PG_PORT = os.environ.get('PG_PORT', '5432')
+# PG_USER = os.environ.get('PG_USER', 'postgres')
+# PG_PASSWORD = os.environ.get('PG_PASSWORD', 'postgres')
+# PG_DB = os.environ.get('PG_DB', 'myfirstproject')
 
 @app.route('/create-database', methods=['POST'])
 def create_database():
